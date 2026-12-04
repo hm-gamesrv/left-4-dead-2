@@ -17,10 +17,10 @@ RUN mkdir -p /opt/depot-downloader \
 WORKDIR /download
 
 RUN wget -qO ./mmsource.tar.gz \
-    https://github.com/alliedmodders/metamod-source/releases/download/1.12.0.1227/mmsource-1.12.0-git1227-linux.tar.gz
+    https://github.com/alliedmodders/metamod-source/releases/download/1.12.0.1231/mmsource-1.12.0-git1231-linux.tar.gz
 
 RUN wget -qO ./sourcemod.tar.gz \
-    https://github.com/alliedmodders/sourcemod/releases/download/1.12.0.7255/sourcemod-1.12.0-git7255-linux.tar.gz
+    https://github.com/alliedmodders/sourcemod/releases/download/1.12.0.7264/sourcemod-1.12.0-git7264-linux.tar.gz
 
 # ===================
 # Install

@@ -8,7 +8,7 @@ if [ ! -f /app/.INSTALLED ]; then
     # Left 4 Dead 2 Dedicated Server Content
     /opt/depot-downloader/DepotDownloader -os linux -validate -dir /app -app 222860 -depot 222861 -manifest 4827977561765481436
     # Left 4 Dead 2 Linux DS Content
-    /opt/depot-downloader/DepotDownloader -os linux -validate -dir /app -app 222860 -depot 222863 -manifest 868244163643826330
+    /opt/depot-downloader/DepotDownloader -os linux -validate -dir /app -app 222860 -depot 222863 -manifest 6079433755941992120
     
     # 下载成功后再标记，避免半截安装被当成已完成
     if [ ! -f /app/srcds_run ]; then
